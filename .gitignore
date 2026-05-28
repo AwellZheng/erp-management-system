@@ -1,0 +1,33 @@
+# 编译产物
+bin/
+obj/
+
+# NuGet
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.cache
+*.lscache
+
+# Visual Studio
+.vs/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# 调试文件
+analyze_web.js
+js_7708.352a22a1.js
+js_index.ef83f7ce.js
+fix_code.py
+zhihuiji_home.html
+zhihuiji_page.txt
+login_page.png
+UI_Analysis_Document.md
+
+# OS文件
+.DS_Store
+Thumbs.db
